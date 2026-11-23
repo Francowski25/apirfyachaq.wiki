@@ -1,0 +1,7 @@
+* [Inicio](Inicio)
+* [Arquitectura del sistema](Arquitectura-del-sistema)
+* [Instalación y ejecución local](Instalación-y-ejecución-local)
+* [Estructura del código](Estructura-del-código)
+* [Modelo de base de datos](Modelo-de-base-de-datos)
+* [Tecnologías y herramientas](Tecnologías-y-herramientas)
+* [Despliegue](Despliegue)
